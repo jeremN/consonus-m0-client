@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360" role="img" aria-label="Mains déposant une jeune pousse dans un pot">
+	<rect width="480" height="360" fill="#F1EDE4" />
+	<circle cx="240" cy="170" r="132" fill="#E2EFE6" />
+	<path d="M170 250c0-26 26-40 70-40s70 14 70 40l-14 74H184z" fill="#C87941" />
+	<rect x="156" y="228" width="168" height="34" rx="10" fill="#A9612F" />
+	<path d="M240 228v-64" stroke="#1B5E42" stroke-width="10" stroke-linecap="round" fill="none" />
+	<path d="M240 186c-30 0-48-18-48-42 26-4 48 12 48 42z" fill="#2E7D52" />
+	<path d="M240 170c26-6 42-26 40-52-26 2-44 22-40 52z" fill="#4F9C6E" />
+	<g fill="#E8B98A">
+		<path d="M96 250c14-30 44-44 74-34l16 6-10 34-24-8c-16-4-28 6-32 20z" />
+		<path d="M384 250c-14-30-44-44-74-34l-16 6 10 34 24-8c16-4 28 6 32 20z" />
+		<rect x="72" y="242" width="60" height="30" rx="15" />
+		<rect x="348" y="242" width="60" height="30" rx="15" />
+	</g>
+</svg>

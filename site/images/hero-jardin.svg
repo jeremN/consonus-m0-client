@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480" role="img" aria-label="Jardin partagé devant des immeubles">
+	<rect width="640" height="480" fill="#EAF3EC" />
+	<circle cx="524" cy="96" r="46" fill="#F6D9A8" />
+	<g fill="#C9D8CE">
+		<rect x="40" y="120" width="110" height="200" rx="6" />
+		<rect x="170" y="70" width="130" height="250" rx="6" />
+		<rect x="320" y="140" width="96" height="180" rx="6" />
+	</g>
+	<g fill="#FBFAF7">
+		<rect x="60" y="146" width="26" height="30" rx="3" /><rect x="104" y="146" width="26" height="30" rx="3" />
+		<rect x="60" y="206" width="26" height="30" rx="3" /><rect x="104" y="206" width="26" height="30" rx="3" />
+		<rect x="192" y="100" width="30" height="34" rx="3" /><rect x="248" y="100" width="30" height="34" rx="3" />
+		<rect x="192" y="166" width="30" height="34" rx="3" /><rect x="248" y="166" width="30" height="34" rx="3" />
+		<rect x="192" y="232" width="30" height="34" rx="3" /><rect x="248" y="232" width="30" height="34" rx="3" />
+		<rect x="340" y="176" width="26" height="30" rx="3" /><rect x="378" y="176" width="26" height="30" rx="3" />
+	</g>
+	<g>
+		<rect x="450" y="196" width="150" height="124" fill="#8C6239" />
+		<path d="M440 200l85-56 85 56z" fill="#1B5E42" />
+		<rect x="500" y="248" width="50" height="72" fill="#5E4326" />
+	</g>
+	<rect y="320" width="640" height="160" fill="#7BA98C" />
+	<g fill="#1B5E42">
+		<ellipse cx="120" cy="292" rx="60" ry="46" /><rect x="112" y="292" width="16" height="40" fill="#5E4326" />
+		<ellipse cx="596" cy="284" rx="52" ry="42" /><rect x="588" y="284" width="16" height="48" fill="#5E4326" />
+	</g>
+	<g fill="#8C6239">
+		<rect x="40" y="372" width="240" height="34" rx="8" />
+		<rect x="320" y="372" width="240" height="34" rx="8" />
+		<rect x="120" y="430" width="400" height="34" rx="8" />
+	</g>
+	<g fill="#2E7D52">
+		<circle cx="80" cy="366" r="16" /><circle cx="140" cy="360" r="18" /><circle cx="200" cy="366" r="16" /><circle cx="252" cy="362" r="14" />
+		<circle cx="360" cy="364" r="16" /><circle cx="420" cy="358" r="18" /><circle cx="480" cy="364" r="16" /><circle cx="532" cy="362" r="14" />
+		<circle cx="180" cy="424" r="18" /><circle cx="260" cy="418" r="20" /><circle cx="340" cy="424" r="18" /><circle cx="420" cy="420" r="16" />
+	</g>
+	<g fill="#D8552F">
+		<circle cx="140" cy="352" r="6" /><circle cx="420" cy="350" r="6" /><circle cx="260" cy="410" r="6" />
+	</g>
+</svg>

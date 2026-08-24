@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" width="480" height="320" role="img" aria-label="Bacs de culture et arrosoir">
+	<rect width="480" height="320" fill="#E4F0E7" />
+	<rect y="236" width="480" height="84" fill="#C3D8C8" />
+	<g fill="#8C6239">
+		<rect x="40" y="196" width="180" height="76" rx="8" />
+		<rect x="256" y="212" width="184" height="60" rx="8" />
+	</g>
+	<g stroke="#2E7D52" stroke-width="8" stroke-linecap="round" fill="none">
+		<path d="M84 196v-56M132 196v-72M180 196v-52" />
+	</g>
+	<g fill="#2E7D52">
+		<circle cx="84" cy="128" r="20" /><circle cx="132" cy="110" r="24" /><circle cx="180" cy="136" r="18" />
+	</g>
+	<g fill="#D8552F">
+		<circle cx="76" cy="150" r="9" /><circle cx="140" cy="132" r="10" /><circle cx="186" cy="158" r="8" />
+	</g>
+	<g fill="#4F9C6E">
+		<rect x="276" y="176" width="14" height="40" rx="7" /><rect x="312" y="164" width="14" height="52" rx="7" />
+		<rect x="348" y="180" width="14" height="36" rx="7" /><rect x="384" y="168" width="14" height="48" rx="7" />
+	</g>
+	<g>
+		<rect x="336" y="52" width="86" height="62" rx="12" fill="#1B5E42" />
+		<path d="M336 70l-40-22v34z" fill="#1B5E42" />
+		<path d="M400 52c0-16-30-16-30 0" stroke="#1B5E42" stroke-width="10" fill="none" />
+	</g>
+	<g fill="#7FB5D8">
+		<circle cx="292" cy="128" r="5" /><circle cx="304" cy="148" r="4" /><circle cx="282" cy="152" r="4" />
+	</g>
+</svg>
