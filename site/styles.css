@@ -1,0 +1,488 @@
+/* =========================================================
+   Café des Trois Moulins — feuille de style unique
+   Palette chaude, mise en page typographique, sans image.
+   ========================================================= */
+
+/* ---------- 1. Jetons de design (custom properties) ---------- */
+
+:root {
+	/* Couleurs chaudes */
+	--color-cream: #fbf4e9;
+	--color-sand: #f3e6d3;
+	--color-clay: #e7d3ba;
+	--color-espresso: #2a1a11;
+	--color-bark: #4a3223;
+	--color-terracotta: #97350f;
+	--color-terracotta-soft: #f6e0d3;
+
+	/* Rôles */
+	--bg-page: var(--color-cream);
+	--bg-alt: var(--color-sand);
+	--bg-dark: var(--color-espresso);
+	--text-main: var(--color-espresso);
+	--text-muted: var(--color-bark);
+	--text-on-dark: var(--color-cream);
+	--text-accent: var(--color-terracotta);
+	--rule: var(--color-clay);
+	--focus: var(--color-terracotta);
+	--focus-on-dark: var(--color-clay);
+
+	/* Typographie */
+	--font-display: 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia,
+		'Times New Roman', serif;
+	--font-body: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto,
+		'Helvetica Neue', Arial, sans-serif;
+
+	/* Échelle typographique fluide (mobile 320px -> desktop 1440px) */
+	--size-xs: 0.8125rem;
+	--size-sm: 0.9375rem;
+	--size-base: clamp(1rem, 0.96rem + 0.2vw, 1.125rem);
+	--size-md: clamp(1.125rem, 1.05rem + 0.35vw, 1.375rem);
+	--size-lg: clamp(1.5rem, 1.3rem + 1vw, 2.25rem);
+	--size-xl: clamp(2.25rem, 1.6rem + 3.2vw, 4.5rem);
+
+	--leading-tight: 1.1;
+	--leading-snug: 1.35;
+	--leading-normal: 1.65;
+	--tracking-wide: 0.14em;
+
+	/* Rythme d'espacement */
+	--space-3xs: 0.25rem;
+	--space-2xs: 0.5rem;
+	--space-xs: 0.75rem;
+	--space-sm: 1rem;
+	--space-md: 1.5rem;
+	--space-lg: 2.25rem;
+	--space-xl: 3.25rem;
+	--space-2xl: clamp(3.5rem, 2rem + 6vw, 6.5rem);
+
+	/* Structure */
+	--measure: 62ch;
+	--container: 72rem;
+	--gutter: clamp(1.25rem, 4vw, 3rem);
+	--radius-sm: 0.375rem;
+	--radius-lg: 1.25rem;
+	--radius-pill: 999px;
+}
+
+/* ---------- 2. Réinitialisation minimale ---------- */
+
+*,
+*::before,
+*::after {
+	box-sizing: border-box;
+}
+
+html {
+	-webkit-text-size-adjust: 100%;
+}
+
+body,
+h1,
+h2,
+h3,
+p,
+dl,
+dd,
+ul,
+figure {
+	margin: 0;
+}
+
+ul {
+	padding: 0;
+	list-style: none;
+}
+
+body {
+	background-color: var(--bg-page);
+	color: var(--text-main);
+	font-family: var(--font-body);
+	font-size: var(--size-base);
+	line-height: var(--leading-normal);
+	/* Aucun débordement horizontal, y compris à 320px. */
+	overflow-x: hidden;
+}
+
+/* ---------- 3. Utilitaires ---------- */
+
+.visually-hidden {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	margin: -1px;
+	padding: 0;
+	border: 0;
+	overflow: hidden;
+	clip: rect(0 0 0 0);
+	clip-path: inset(50%);
+	white-space: nowrap;
+}
+
+.skip-link {
+	position: absolute;
+	left: var(--space-sm);
+	top: var(--space-sm);
+	z-index: 10;
+	transform: translateY(-200%);
+	padding: var(--space-2xs) var(--space-sm);
+	border-radius: var(--radius-sm);
+	background-color: var(--color-espresso);
+	color: var(--text-on-dark);
+	font-size: var(--size-sm);
+	text-decoration: none;
+}
+
+.skip-link:focus {
+	transform: translateY(0);
+}
+
+/* Focus visible et cohérent partout. */
+a:focus-visible,
+:focus-visible {
+	outline: 3px solid var(--focus);
+	outline-offset: 3px;
+	border-radius: var(--radius-sm);
+}
+
+.section--contact :focus-visible {
+	outline-color: var(--focus-on-dark);
+}
+
+/* ---------- 4. Structure commune ---------- */
+
+.hero__inner,
+.section__inner,
+.footer__text {
+	width: 100%;
+	max-width: var(--container);
+	margin-inline: auto;
+	padding-inline: var(--gutter);
+}
+
+.section {
+	padding-block: var(--space-2xl);
+}
+
+.section--hours {
+	background-color: var(--bg-alt);
+}
+
+.section__title {
+	font-family: var(--font-display);
+	font-size: var(--size-lg);
+	font-weight: 600;
+	line-height: var(--leading-snug);
+	letter-spacing: -0.01em;
+}
+
+.section__title::after {
+	content: '';
+	display: block;
+	width: 3.5rem;
+	height: 0.25rem;
+	margin-top: var(--space-sm);
+	border-radius: var(--radius-pill);
+	background-color: var(--text-accent);
+}
+
+.section__lead {
+	max-width: var(--measure);
+	margin-top: var(--space-md);
+	color: var(--text-muted);
+	font-size: var(--size-md);
+	text-wrap: pretty;
+}
+
+/* ---------- 5. Hero ---------- */
+
+.hero {
+	position: relative;
+	overflow: hidden;
+	padding-block: calc(var(--space-2xl) + var(--space-md)) var(--space-2xl);
+	background-color: var(--color-terracotta-soft);
+	background-image: radial-gradient(
+			circle at 88% 8%,
+			var(--color-clay) 0,
+			var(--color-clay) 22%,
+			transparent 22.5%
+		),
+		radial-gradient(circle at 6% 96%, var(--color-sand) 0, var(--color-sand) 16%, transparent 16.5%);
+	border-bottom: 1px solid var(--rule);
+}
+
+.hero__inner {
+	position: relative;
+}
+
+.hero__eyebrow {
+	color: var(--text-accent);
+	font-size: var(--size-xs);
+	font-weight: 700;
+	letter-spacing: var(--tracking-wide);
+	line-height: var(--leading-snug);
+	text-transform: uppercase;
+}
+
+.hero__title {
+	margin-top: var(--space-sm);
+	font-family: var(--font-display);
+	font-size: var(--size-xl);
+	font-weight: 600;
+	line-height: var(--leading-tight);
+	letter-spacing: -0.02em;
+	text-wrap: balance;
+	/* Sécurité anti-débordement sur très petits écrans. */
+	overflow-wrap: break-word;
+}
+
+.hero__tagline {
+	position: relative;
+	margin-top: var(--space-md);
+	padding-left: var(--space-sm);
+	border-left: 0.25rem solid var(--text-accent);
+	font-family: var(--font-display);
+	font-size: var(--size-md);
+	font-style: italic;
+	color: var(--text-muted);
+}
+
+.hero__note {
+	max-width: var(--measure);
+	margin-top: var(--space-md);
+	color: var(--text-muted);
+	text-wrap: pretty;
+}
+
+/* ---------- 6. Horaires ---------- */
+
+.hours {
+	margin-top: var(--space-lg);
+	border-top: 1px solid var(--rule);
+}
+
+.hours__row {
+	display: flex;
+	flex-wrap: wrap;
+	gap: var(--space-3xs) var(--space-md);
+	align-items: baseline;
+	justify-content: space-between;
+	padding-block: var(--space-xs);
+	border-bottom: 1px solid var(--rule);
+}
+
+.hours__day {
+	font-weight: 700;
+	letter-spacing: 0.01em;
+}
+
+.hours__time {
+	margin: 0;
+	font-family: var(--font-display);
+	font-size: var(--size-md);
+	font-variant-numeric: tabular-nums;
+	color: var(--text-muted);
+}
+
+.hours__row--closed .hours__time {
+	color: var(--text-accent);
+	font-style: italic;
+	font-weight: 600;
+}
+
+/* ---------- 7. Boissons ---------- */
+
+.drinks {
+	margin-top: var(--space-lg);
+	display: grid;
+	gap: var(--space-sm);
+}
+
+.drink {
+	display: grid;
+	grid-template-columns: 1fr auto;
+	align-items: baseline;
+	gap: var(--space-3xs) var(--space-md);
+	padding: var(--space-md);
+	border: 1px solid var(--rule);
+	border-radius: var(--radius-lg);
+	background-color: var(--bg-alt);
+}
+
+.drink__name {
+	grid-column: 1;
+	font-family: var(--font-display);
+	font-size: var(--size-md);
+	font-weight: 600;
+	line-height: var(--leading-snug);
+}
+
+.drink__price {
+	grid-column: 2;
+	grid-row: 1;
+	font-size: var(--size-md);
+	font-weight: 700;
+	font-variant-numeric: tabular-nums;
+	color: var(--text-accent);
+	white-space: nowrap;
+}
+
+.drink__desc {
+	grid-column: 1 / -1;
+	color: var(--text-muted);
+	font-size: var(--size-sm);
+	line-height: var(--leading-snug);
+}
+
+/* ---------- 8. Contact ---------- */
+
+.section--contact {
+	background-color: var(--bg-dark);
+	color: var(--text-on-dark);
+}
+
+.section--contact .section__lead {
+	color: var(--color-clay);
+}
+
+.section--contact .section__title::after {
+	background-color: var(--color-clay);
+}
+
+.contact {
+	margin-top: var(--space-lg);
+	display: grid;
+	gap: var(--space-lg);
+}
+
+.contact__label {
+	font-size: var(--size-xs);
+	font-weight: 700;
+	letter-spacing: var(--tracking-wide);
+	text-transform: uppercase;
+	color: var(--color-clay);
+}
+
+.contact__value {
+	margin-top: var(--space-2xs);
+	font-family: var(--font-display);
+	font-size: var(--size-md);
+	font-style: normal;
+	line-height: var(--leading-normal);
+}
+
+.contact__link {
+	color: var(--text-on-dark);
+	text-decoration: underline;
+	text-decoration-thickness: 0.08em;
+	text-underline-offset: 0.25em;
+	white-space: nowrap;
+}
+
+.contact__link:hover {
+	color: var(--color-clay);
+}
+
+/* ---------- 9. Pied de page ---------- */
+
+.footer {
+	padding-block: var(--space-lg);
+	border-top: 1px solid var(--rule);
+	background-color: var(--bg-page);
+}
+
+.footer__text {
+	color: var(--text-muted);
+	font-size: var(--size-sm);
+	text-align: center;
+	text-wrap: pretty;
+}
+
+/* ---------- 10. Points de rupture ---------- */
+
+/* Tablette : à partir de 40rem (640px) */
+@media (min-width: 40em) {
+	.hours__row {
+		padding-block: var(--space-md);
+	}
+
+	.drinks {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+		gap: var(--space-md);
+	}
+
+	.contact {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+		gap: var(--space-xl);
+	}
+}
+
+/* Bureau : à partir de 64rem (1024px) */
+@media (min-width: 64em) {
+	.hero {
+		padding-block: calc(var(--space-2xl) + var(--space-xl)) var(--space-2xl);
+	}
+
+	.hero__inner {
+		display: grid;
+		grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+		column-gap: var(--space-xl);
+		align-items: end;
+	}
+
+	.hero__eyebrow,
+	.hero__title {
+		grid-column: 1;
+	}
+
+	.hero__tagline {
+		grid-column: 1;
+		margin-top: var(--space-lg);
+	}
+
+	.hero__note {
+		grid-column: 2;
+		grid-row: 1 / span 3;
+		align-self: end;
+		padding-left: var(--space-lg);
+		border-left: 1px solid var(--rule);
+	}
+
+	.section__inner {
+		display: grid;
+		grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+		column-gap: var(--space-xl);
+	}
+
+	.section__title {
+		grid-column: 1;
+		grid-row: 1;
+	}
+
+	.section__lead {
+		grid-column: 1;
+		grid-row: 2;
+		margin-top: var(--space-md);
+		font-size: var(--size-base);
+	}
+
+	.hours,
+	.drinks,
+	.contact {
+		grid-column: 2;
+		grid-row: 1 / span 2;
+		margin-top: 0;
+	}
+
+	.drinks {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+}
+
+/* ---------- 11. Préférences utilisateur ---------- */
+
+@media (prefers-reduced-motion: reduce) {
+	.skip-link {
+		transition: none;
+	}
+}

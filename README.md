@@ -40,3 +40,15 @@ npm run build
 You can preview the production build with `npm run preview`.
 
 > To deploy your app, you may need to install an [adapter](https://svelte.dev/docs/kit/adapters) for your target environment.
+
+## Site statique « Café des Trois Moulins »
+
+Le dossier `site/` contient une page unique, écrite à la main, sans JavaScript ni
+aucune ressource externe (pas d'image, pas d'icône, pas de police distante) :
+
+- `site/index.html` — document HTML5 sémantique (hero, horaires, boissons, contact) ;
+- `site/styles.css` — feuille de style unique, palette chaude et variables CSS,
+  mise en page « mobile first » avec points de rupture à 40rem et 64rem.
+
+Il suffit d'ouvrir `site/index.html` directement dans un navigateur : aucun
+serveur ni étape de build n'est nécessaire.
