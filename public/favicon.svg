@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Atelier Lumière">
+	<rect width="32" height="32" rx="7" fill="#fbf6ef" />
+	<rect x="12" y="14" width="8" height="13" rx="1.6" fill="#e3d5c0" />
+	<rect x="15.6" y="10.5" width="0.8" height="3.5" fill="#2a1f18" />
+	<path d="M16 4.5c3.4 3.2 4.6 5.4 4.6 7.3a4.6 4.6 0 0 1-9.2 0c0-1.9 1.2-4.1 4.6-7.3Z" fill="#a4441f" />
+</svg>

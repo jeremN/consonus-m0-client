@@ -1,0 +1,5 @@
+# Allow crawling everything by default.
+User-agent: *
+Allow: /
+
+Sitemap: https://atelier-lumiere-lyon.fr/sitemap-index.xml

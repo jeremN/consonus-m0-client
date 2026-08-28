@@ -1,0 +1,54 @@
+---
+import { Picture } from 'astro:assets';
+import heroImage from '../assets/images/hero.jpg';
+import { content, sectionIds, type Locale } from '../data/content';
+
+interface Props {
+	locale: Locale;
+}
+
+const { locale } = Astro.props;
+const t = content[locale].hero;
+---
+
+<section id={sectionIds.hero} class="bg-cream" aria-labelledby="hero-title">
+	<div
+		class="shell grid items-center gap-10 pt-12 pb-14 sm:pt-16 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] lg:gap-16 lg:pt-24 lg:pb-28"
+	>
+		<div class="max-w-[38rem]">
+			<p class="eyebrow">{t.eyebrow}</p>
+			<h1 id="hero-title" class="mt-4 text-4xl sm:text-5xl lg:text-6xl">{t.title}</h1>
+			<p class="mt-4 font-display text-xl text-clay sm:text-2xl">{t.tagline}</p>
+			<p class="mt-6 max-w-prose text-base text-ink/80 sm:text-lg">{t.intro}</p>
+			<div class="mt-8 flex flex-wrap items-center gap-3">
+				<a
+					href={`#${sectionIds.formats}`}
+					class="inline-flex items-center rounded-full bg-ink px-6 py-3 text-sm font-medium text-cream no-underline transition-colors hover:bg-ember-deep"
+				>
+					{t.primaryCta}
+				</a>
+				<a
+					href={`#${sectionIds.contact}`}
+					class="inline-flex items-center rounded-full border border-sand px-6 py-3 text-sm font-medium text-ink no-underline transition-colors hover:border-ember hover:text-ember-deep"
+				>
+					{t.secondaryCta}
+				</a>
+			</div>
+		</div>
+
+		<figure class="m-0 aspect-[4/3] overflow-hidden rounded-2xl border border-sand/70 bg-wax">
+			<Picture
+				src={heroImage}
+				alt={t.imageAlt}
+				formats={['avif', 'webp']}
+				fallbackFormat="jpg"
+				widths={[480, 768, 1024, 1440]}
+				sizes="(min-width: 64rem) 48vw, 100vw"
+				loading="eager"
+				fetchpriority="high"
+				decoding="async"
+				class="block h-full w-full object-cover"
+			/>
+		</figure>
+	</div>
+</section>
