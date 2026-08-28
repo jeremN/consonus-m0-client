@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-hidden="true">
+  <title>Photo de remplacement</title>
+  <defs>
+    <linearGradient id="bga" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F5E6C8"/><stop offset="1" stop-color="#CDA469"/>
+    </linearGradient>
+    <radialGradient id="vga" cx="0.5" cy="0.42" r="0.75">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bga)"/>
+  <rect width="1200" height="800" fill="url(#vga)"/>
+  <circle cx="200" cy="705" r="4" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="999" cy="52" r="3" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="1186" cy="707" r="2" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="313" cy="62" r="5" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="908" cy="693" r="4" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="1195" cy="472" r="3" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="758" cy="375" r="2" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="893" cy="290" r="5" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="1136" cy="777" r="4" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="95" cy="764" r="3" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="442" cy="43" r="2" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="577" cy="70" r="5" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="500" cy="477" r="4" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="259" cy="480" r="3" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="206" cy="319" r="2" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="997" cy="234" r="5" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="440" cy="369" r="4" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="39" cy="676" r="3" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="642" cy="499" r="2" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="1161" cy="398" r="5" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="716" cy="773" r="4" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="411" cy="456" r="3" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="246" cy="7" r="2" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="1181" cy="498" r="5" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="432" cy="697" r="4" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="367" cy="460" r="3" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="490" cy="603" r="2" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="113" cy="598" r="5" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="84" cy="269" r="4" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="595" cy="624" r="3" fill="#FFFFFF" opacity="0.28"/>
+  <rect x="0" y="560" width="1200" height="240" fill="#8A5A2B" opacity="0.5"/>
+  <rect x="120" y="180" width="960" height="380" rx="24" fill="#7A4A22" opacity="0.35"/>
+  <rect x="170" y="230" width="380" height="130" rx="16" fill="#E8B96A" opacity="0.85"/>
+  <rect x="170" y="400" width="380" height="110" rx="16" fill="#C98A3C" opacity="0.85"/>
+  <circle cx="820" cy="300" r="90" fill="#C98A3C"/>
+  <circle cx="820" cy="290" r="90" fill="#E8B96A"/>
+  <rect x="700" y="420" width="360" height="90" rx="45" fill="#C98A3C"/>
+</svg>

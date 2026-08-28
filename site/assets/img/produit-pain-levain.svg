@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-hidden="true">
+  <title>Photo de remplacement</title>
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F3DFBB"/><stop offset="1" stop-color="#D8B583"/>
+    </linearGradient>
+    <radialGradient id="vg2" cx="0.5" cy="0.42" r="0.75">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg2)"/>
+  <rect width="800" height="600" fill="url(#vg2)"/>
+  <rect x="0" y="432" width="800" height="168" fill="#8A5A2B" opacity="0.55"/>
+  <rect x="0" y="432" width="800" height="6" fill="#6B3F1D" opacity="0.35"/>
+  <circle cx="787" cy="592" r="3" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="238" cy="127" r="2" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="645" cy="226" r="5" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="232" cy="97" r="4" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="135" cy="420" r="3" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="114" cy="147" r="2" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="729" cy="430" r="5" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="268" cy="269" r="4" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="91" cy="272" r="3" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="246" cy="367" r="2" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="781" cy="162" r="5" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="496" cy="449" r="4" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="655" cy="44" r="3" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="26" cy="203" r="2" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="97" cy="598" r="5" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="52" cy="517" r="4" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="419" cy="264" r="3" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="254" cy="183" r="2" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="400" cy="330" r="210" fill="#A2450C" opacity="0.75"/>
+  <circle cx="400" cy="315" r="210" fill="#C98A3C"/>
+  <circle cx="400" cy="315" r="150" fill="#E8B96A" opacity="0.45"/>
+  <path d="M250 315 H550 M400 165 V465" stroke="#7A3D0E" stroke-width="12" stroke-linecap="round" opacity="0.6"/>
+</svg>

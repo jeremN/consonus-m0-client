@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-hidden="true">
+  <title>Photo de remplacement</title>
+  <defs>
+    <linearGradient id="bg6" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F3DFBB"/><stop offset="1" stop-color="#D8B583"/>
+    </linearGradient>
+    <radialGradient id="vg6" cx="0.5" cy="0.42" r="0.75">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg6)"/>
+  <rect width="800" height="600" fill="url(#vg6)"/>
+  <rect x="0" y="432" width="800" height="168" fill="#8A5A2B" opacity="0.55"/>
+  <rect x="0" y="432" width="800" height="6" fill="#6B3F1D" opacity="0.35"/>
+  <circle cx="71" cy="364" r="3" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="114" cy="139" r="2" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="569" cy="446" r="5" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="780" cy="309" r="4" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="411" cy="496" r="3" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="534" cy="319" r="2" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="781" cy="226" r="5" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="528" cy="257" r="4" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="367" cy="196" r="3" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="122" cy="59" r="2" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="97" cy="438" r="5" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="372" cy="581" r="4" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="35" cy="104" r="3" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="62" cy="447" r="2" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="341" cy="490" r="5" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="600" cy="313" r="4" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="471" cy="284" r="3" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="98" cy="435" r="2" fill="#FFFFFF" opacity="0.28"/>
+  <ellipse cx="400" cy="360" rx="230" ry="200" fill="#A2450C" opacity="0.7"/>
+  <ellipse cx="400" cy="340" rx="230" ry="200" fill="#C98A3C"/>
+  <ellipse cx="400" cy="340" rx="180" ry="152" fill="#C4374E"/>
+  <ellipse cx="400" cy="330" rx="180" ry="152" fill="#E0596E"/>
+  <circle cx="330" cy="290" r="20" fill="#F49AA8" opacity="0.9"/>
+  <circle cx="430" cy="270" r="16" fill="#F49AA8" opacity="0.9"/>
+  <circle cx="470" cy="350" r="22" fill="#F49AA8" opacity="0.9"/>
+  <circle cx="350" cy="390" r="18" fill="#F49AA8" opacity="0.9"/>
+  <circle cx="400" cy="330" r="14" fill="#F49AA8" opacity="0.9"/>
+  <circle cx="280" cy="340" r="15" fill="#F49AA8" opacity="0.9"/>
+  <circle cx="510" cy="290" r="13" fill="#F49AA8" opacity="0.9"/>
+</svg>

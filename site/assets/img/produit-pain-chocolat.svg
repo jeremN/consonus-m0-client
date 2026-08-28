@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-hidden="true">
+  <title>Photo de remplacement</title>
+  <defs>
+    <linearGradient id="bg4" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F3DFBB"/><stop offset="1" stop-color="#D8B583"/>
+    </linearGradient>
+    <radialGradient id="vg4" cx="0.5" cy="0.42" r="0.75">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg4)"/>
+  <rect width="800" height="600" fill="url(#vg4)"/>
+  <rect x="0" y="432" width="800" height="168" fill="#8A5A2B" opacity="0.55"/>
+  <rect x="0" y="432" width="800" height="6" fill="#6B3F1D" opacity="0.35"/>
+  <circle cx="429" cy="178" r="5" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="752" cy="433" r="4" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="783" cy="212" r="3" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="506" cy="379" r="2" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="673" cy="158" r="5" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="148" cy="109" r="4" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="579" cy="328" r="3" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="222" cy="263" r="2" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="629" cy="234" r="5" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="184" cy="89" r="4" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="439" cy="476" r="3" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="258" cy="515" r="2" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="521" cy="374" r="5" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="444" cy="325" r="4" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="395" cy="120" r="3" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="550" cy="415" r="2" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="445" cy="98" r="5" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="0" cy="9" r="4" fill="#FFFFFF" opacity="0.28"/>
+  <rect x="200" y="210" width="400" height="230" rx="40" fill="#A2450C" opacity="0.75" transform="translate(0 16)"/>
+  <rect x="200" y="200" width="400" height="230" rx="40" fill="#C98A3C"/>
+  <path d="M270 200 V430 M400 200 V430 M530 200 V430" stroke="#E8B96A" stroke-width="12" opacity="0.75"/>
+  <rect x="200" y="290" width="400" height="30" rx="15" fill="#5A3315" opacity="0.35"/>
+</svg>

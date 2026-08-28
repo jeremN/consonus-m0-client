@@ -40,3 +40,16 @@ npm run build
 You can preview the production build with `npm run preview`.
 
 > To deploy your app, you may need to install an [adapter](https://svelte.dev/docs/kit/adapters) for your target environment.
+
+## Site vitrine statique — Le Fournil des Terreaux
+
+Le dossier [`site/`](./site) contient un site vitrine statique d'une page
+(HTML5, CSS3, JavaScript natif — aucun back-end, aucune étape de build).
+Ouvrir `site/index.html` directement, ou lancer un serveur local :
+
+```sh
+npm run preview:site   # http://localhost:4173
+```
+
+Les instructions pour remplacer les textes, les prix, les horaires et les images
+se trouvent dans [`site/README.md`](./site/README.md).

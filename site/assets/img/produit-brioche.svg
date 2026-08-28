@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-hidden="true">
+  <title>Photo de remplacement</title>
+  <defs>
+    <linearGradient id="bg7" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F3DFBB"/><stop offset="1" stop-color="#D8B583"/>
+    </linearGradient>
+    <radialGradient id="vg7" cx="0.5" cy="0.42" r="0.75">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg7)"/>
+  <rect width="800" height="600" fill="url(#vg7)"/>
+  <rect x="0" y="432" width="800" height="168" fill="#8A5A2B" opacity="0.55"/>
+  <rect x="0" y="432" width="800" height="6" fill="#6B3F1D" opacity="0.35"/>
+  <circle cx="116" cy="333" r="4" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="771" cy="240" r="3" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="62" cy="87" r="2" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="117" cy="450" r="5" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="280" cy="65" r="4" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="727" cy="300" r="3" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="706" cy="227" r="2" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="681" cy="254" r="5" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="60" cy="53" r="4" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="267" cy="520" r="3" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="326" cy="119" r="2" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="253" cy="138" r="5" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="768" cy="569" r="4" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="671" cy="84" r="3" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="714" cy="75" r="2" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="49" cy="438" r="5" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="36" cy="501" r="4" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="595" cy="224" r="3" fill="#FFFFFF" opacity="0.28"/>
+  <ellipse cx="400" cy="420" rx="220" ry="130" fill="#A2450C" opacity="0.7"/>
+  <ellipse cx="400" cy="400" rx="220" ry="130" fill="#C98A3C"/>
+  <circle cx="400" cy="250" r="110" fill="#A2450C" opacity="0.6"/>
+  <circle cx="400" cy="238" r="110" fill="#E8B96A"/>
+  <path d="M230 400 Q400 330 570 400" stroke="#E8B96A" stroke-width="14" fill="none" opacity="0.6"/>
+</svg>

@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Le Fournil des Terreaux — Boulangerie artisanale à Lyon</title>
+  <meta name="description" content="Boulangerie artisanale à Lyon : pains au levain cuits sur pierre, viennoiseries pur beurre et pâtisseries maison. Horaires, adresse et contact direct.">
+  <meta name="keywords" content="boulangerie, Lyon, pain au levain, viennoiserie, artisan boulanger, Terreaux">
+  <meta name="author" content="Le Fournil des Terreaux">
+  <meta name="theme-color" content="#54331A">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.lefournildesterreaux.fr/">
+
+  <!-- Open Graph / réseaux sociaux -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:site_name" content="Le Fournil des Terreaux">
+  <meta property="og:title" content="Le Fournil des Terreaux — Boulangerie artisanale à Lyon">
+  <meta property="og:description" content="Pains au levain, viennoiseries pur beurre et pâtisseries maison, place des Terreaux à Lyon.">
+  <meta property="og:url" content="https://www.lefournildesterreaux.fr/">
+  <meta property="og:image" content="assets/img/hero-bakery.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Le Fournil des Terreaux — Boulangerie artisanale à Lyon">
+  <meta name="twitter:description" content="Pains au levain, viennoiseries pur beurre et pâtisseries maison, place des Terreaux à Lyon.">
+  <meta name="twitter:image" content="assets/img/hero-bakery.svg">
+
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/img/favicon.svg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Karla:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <noscript>
+    <style>
+      /* Sans JavaScript, la navigation reste dépliée et le bouton disparaît. */
+      .nav { display: block; flex-basis: 100%; }
+      .nav-toggle { display: none; }
+    </style>
+  </noscript>
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu principal</a>
+
+  <header class="site-header" id="haut">
+    <div class="wrap site-header__inner">
+      <a class="wordmark" href="#haut" aria-label="Le Fournil des Terreaux, accueil">
+        <span class="wordmark__mark" aria-hidden="true">LF</span>
+        <span class="wordmark__text">
+          <span class="wordmark__name">Le Fournil</span>
+          <span class="wordmark__sub">des Terreaux &middot; Lyon</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" id="nav-toggle" aria-expanded="false" aria-controls="nav-principal">
+        <span class="nav-toggle__bars" aria-hidden="true"></span>
+        <span class="nav-toggle__label">Menu</span>
+      </button>
+
+      <nav class="nav" id="nav-principal" aria-label="Navigation principale">
+        <ul class="nav__list">
+          <li><a href="#produits">Nos pains</a></li>
+          <li><a href="#horaires">Horaires</a></li>
+          <li><a href="#adresse">Adresse</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="accueil" aria-labelledby="hero-titre">
+      <img class="hero__media" src="assets/img/hero-bakery.svg" width="1600" height="900"
+           alt="Miches de pain au levain et baguettes dorées posées sur le comptoir en bois du fournil." fetchpriority="high">
+      <div class="wrap hero__inner">
+        <p class="hero__eyebrow">Boulangerie artisanale depuis 1998</p>
+        <h1 class="hero__title" id="hero-titre">Le Fournil des&nbsp;Terreaux</h1>
+        <p class="hero__tagline">Le pain au levain cuit sur pierre, chaque matin, au cœur de Lyon.</p>
+        <p class="hero__intro">
+          Farines de meule françaises, fermentation lente de dix-huit heures et beurre de
+          Charentes&nbsp;: nos pains et viennoiseries sont façonnés à la main dans notre fournil,
+          à quelques pas de la place des Terreaux.
+        </p>
+        <p class="hero__actions">
+          <a class="btn btn--primary" href="#produits">Voir nos produits</a>
+          <a class="btn btn--ghost" href="tel:+33478000000">Appeler la boutique</a>
+        </p>
+        <p class="hero__status" id="statut-ouverture" hidden></p>
+      </div>
+    </section>
+
+    <!-- ============ PRODUITS ============ -->
+    <section class="section section--produits" id="produits" aria-labelledby="produits-titre">
+      <div class="wrap">
+        <header class="section__head">
+          <p class="section__eyebrow">La boutique</p>
+          <h2 class="section__title" id="produits-titre">Pains &amp; viennoiseries</h2>
+          <p class="section__lead">
+            Une sélection cuite plusieurs fois par jour. Les prix indiqués sont donnés
+            à titre indicatif et peuvent varier selon la saison et le poids des pièces.
+          </p>
+        </header>
+
+        <ul class="produits" role="list">
+          <li class="produit">
+            <img class="produit__img" src="assets/img/produit-baguette.svg" width="800" height="600" loading="lazy"
+                 alt="Baguette de tradition à la croûte dorée et grignée, posée sur un plan de travail fariné.">
+            <div class="produit__body">
+              <h3 class="produit__nom">Baguette de tradition</h3>
+              <p class="produit__desc">Pétrissage lent, pointage de 18&nbsp;h, croûte fine et mie crème.</p>
+              <p class="produit__prix"><span class="produit__prix-label">Prix indicatif&nbsp;:</span> 1,30&nbsp;€ <span class="produit__unite">/ pièce</span></p>
+            </div>
+          </li>
+
+          <li class="produit">
+            <img class="produit__img" src="assets/img/produit-pain-levain.svg" width="800" height="600" loading="lazy"
+                 alt="Miche ronde de pain au levain scarifiée en croix, à la croûte brune et farinée.">
+            <div class="produit__body">
+              <h3 class="produit__nom">Miche au levain</h3>
+              <p class="produit__desc">Farine de meule T80, levain naturel, cuite sur sole de pierre.</p>
+              <p class="produit__prix"><span class="produit__prix-label">Prix indicatif&nbsp;:</span> 6,50&nbsp;€ <span class="produit__unite">/ 1&nbsp;kg</span></p>
+            </div>
+          </li>
+
+          <li class="produit">
+            <img class="produit__img" src="assets/img/produit-fougasse.svg" width="800" height="600" loading="lazy"
+                 alt="Fougasse aux herbes entaillée en épi, dorée à l'huile d'olive.">
+            <div class="produit__body">
+              <h3 class="produit__nom">Fougasse aux herbes</h3>
+              <p class="produit__desc">Huile d'olive, romarin et thym, façonnée en épi. Cuisson du midi.</p>
+              <p class="produit__prix"><span class="produit__prix-label">Prix indicatif&nbsp;:</span> 4,20&nbsp;€ <span class="produit__unite">/ pièce</span></p>
+            </div>
+          </li>
+
+          <li class="produit">
+            <img class="produit__img" src="assets/img/produit-croissant.svg" width="800" height="600" loading="lazy"
+                 alt="Croissant pur beurre feuilleté, aux pointes recourbées et à la surface brillante.">
+            <div class="produit__body">
+              <h3 class="produit__nom">Croissant pur beurre</h3>
+              <p class="produit__desc">Beurre AOP Charentes-Poitou, feuilletage tourné à la main.</p>
+              <p class="produit__prix"><span class="produit__prix-label">Prix indicatif&nbsp;:</span> 1,40&nbsp;€ <span class="produit__unite">/ pièce</span></p>
+            </div>
+          </li>
+
+          <li class="produit">
+            <img class="produit__img" src="assets/img/produit-pain-chocolat.svg" width="800" height="600" loading="lazy"
+                 alt="Pain au chocolat rectangulaire, feuilletage visible et deux barres de chocolat noir.">
+            <div class="produit__body">
+              <h3 class="produit__nom">Pain au chocolat</h3>
+              <p class="produit__desc">Deux barres de chocolat noir 64&nbsp;%, feuilletage pur beurre.</p>
+              <p class="produit__prix"><span class="produit__prix-label">Prix indicatif&nbsp;:</span> 1,60&nbsp;€ <span class="produit__unite">/ pièce</span></p>
+            </div>
+          </li>
+
+          <li class="produit">
+            <img class="produit__img" src="assets/img/produit-pain-raisins.svg" width="800" height="600" loading="lazy"
+                 alt="Pain aux raisins en spirale, garni de crème pâtissière et de raisins blonds.">
+            <div class="produit__body">
+              <h3 class="produit__nom">Pain aux raisins</h3>
+              <p class="produit__desc">Crème pâtissière à la vanille de Madagascar, raisins blonds macérés.</p>
+              <p class="produit__prix"><span class="produit__prix-label">Prix indicatif&nbsp;:</span> 1,80&nbsp;€ <span class="produit__unite">/ pièce</span></p>
+            </div>
+          </li>
+
+          <li class="produit">
+            <img class="produit__img" src="assets/img/produit-tarte-pralines.svg" width="800" height="600" loading="lazy"
+                 alt="Part de tarte aux pralines roses de Lyon, garniture rose vif sur pâte sablée.">
+            <div class="produit__body">
+              <h3 class="produit__nom">Tarte aux pralines</h3>
+              <p class="produit__desc">La spécialité lyonnaise&nbsp;: pralines roses concassées, crème et pâte sablée.</p>
+              <p class="produit__prix"><span class="produit__prix-label">Prix indicatif&nbsp;:</span> 3,50&nbsp;€ <span class="produit__unite">/ part</span></p>
+            </div>
+          </li>
+
+          <li class="produit">
+            <img class="produit__img" src="assets/img/produit-brioche.svg" width="800" height="600" loading="lazy"
+                 alt="Brioche à tête dorée et gonflée, posée sur une planche en bois.">
+            <div class="produit__body">
+              <h3 class="produit__nom">Brioche à tête</h3>
+              <p class="produit__desc">Œufs fermiers, beurre frais, mie filante. Disponible le week-end.</p>
+              <p class="produit__prix"><span class="produit__prix-label">Prix indicatif&nbsp;:</span> 5,90&nbsp;€ <span class="produit__unite">/ 400&nbsp;g</span></p>
+            </div>
+          </li>
+        </ul>
+
+        <p class="produits__note">
+          Pains spéciaux du jour (seigle, graines, petit épeautre) annoncés en boutique.
+          Commandes de pains pour les fêtes à passer 48&nbsp;h à l'avance par téléphone.
+        </p>
+      </div>
+    </section>
+
+    <!-- ============ HORAIRES + ADRESSE ============ -->
+    <div class="section section--infos">
+      <div class="wrap infos">
+
+        <section class="card card--horaires" id="horaires" aria-labelledby="horaires-titre">
+          <h2 class="card__title" id="horaires-titre">Horaires d'ouverture</h2>
+          <p class="card__lead">Le fournil tourne dès 4&nbsp;h du matin&nbsp;; la boutique ouvre à 7&nbsp;h.</p>
+          <table class="horaires">
+            <caption class="visually-hidden">Horaires d'ouverture de la boutique, semaine par semaine</caption>
+            <tbody>
+              <tr><th scope="row">Lundi</th><td>Fermé</td></tr>
+              <tr><th scope="row">Mardi</th><td>07:00 – 13:00 &middot; 15:30 – 19:30</td></tr>
+              <tr><th scope="row">Mercredi</th><td>07:00 – 13:00 &middot; 15:30 – 19:30</td></tr>
+              <tr><th scope="row">Jeudi</th><td>07:00 – 13:00 &middot; 15:30 – 19:30</td></tr>
+              <tr><th scope="row">Vendredi</th><td>07:00 – 13:00 &middot; 15:30 – 19:30</td></tr>
+              <tr><th scope="row">Samedi</th><td>07:00 – 19:00 <span class="horaires__note">en continu</span></td></tr>
+              <tr><th scope="row">Dimanche</th><td>07:30 – 13:00</td></tr>
+            </tbody>
+          </table>
+          <p class="card__note">Fermeture annuelle&nbsp;: du 1<sup>er</sup> au 21 août.</p>
+        </section>
+
+        <section class="card card--adresse" id="adresse" aria-labelledby="adresse-titre">
+          <h2 class="card__title" id="adresse-titre">Nous trouver</h2>
+          <p class="card__lead">À l'angle de la rue, à deux minutes à pied de la place des Terreaux.</p>
+          <address class="adresse">
+            <span class="adresse__ligne adresse__ligne--nom">Le Fournil des Terreaux</span>
+            <span class="adresse__ligne">12, rue Sainte-Catherine</span>
+            <span class="adresse__ligne">69001 Lyon</span>
+            <span class="adresse__ligne">France</span>
+          </address>
+          <ul class="acces" role="list">
+            <li><span class="acces__label">Métro</span> Hôtel de Ville – Louis Pradel (lignes A et C), 3&nbsp;min à pied</li>
+            <li><span class="acces__label">Bus</span> Arrêt Terreaux, lignes C3 et C13</li>
+            <li><span class="acces__label">Vélo</span> Station Vélo'v n<sup>o</sup>&nbsp;1002, quai Saint-Vincent</li>
+          </ul>
+          <p class="card__note">Boutique de plain-pied, accessible aux personnes à mobilité réduite.</p>
+          <img class="card__img" src="assets/img/atelier-fournil.svg" width="1200" height="800" loading="lazy"
+               alt="Vue du fournil : plans de travail en bois, banneton et miches en attente d'enfournement.">
+        </section>
+
+      </div>
+    </div>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section section--contact" id="contact" aria-labelledby="contact-titre">
+      <div class="wrap contact">
+        <div class="contact__intro">
+          <p class="section__eyebrow">Contact direct</p>
+          <h2 class="section__title" id="contact-titre">Un pain sur mesure&nbsp;? Appelez-nous.</h2>
+          <p class="section__lead">
+            Pas de formulaire, pas d'attente&nbsp;: nous répondons directement au téléphone
+            pendant les heures d'ouverture, ou par courriel sous 48&nbsp;heures.
+          </p>
+        </div>
+        <ul class="contact__list" role="list">
+          <li class="contact__item">
+            <span class="contact__label">Téléphone</span>
+            <a class="contact__link" href="tel:+33478000000">04&nbsp;78&nbsp;00&nbsp;00&nbsp;00</a>
+            <span class="contact__hint">Du mardi au dimanche, aux heures d'ouverture</span>
+          </li>
+          <li class="contact__item">
+            <span class="contact__label">Courriel</span>
+            <a class="contact__link" href="mailto:bonjour@lefournildesterreaux.fr">bonjour@lefournildesterreaux.fr</a>
+            <span class="contact__hint">Commandes spéciales, devis et demandes presse</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer" aria-labelledby="footer-titre">
+    <div class="wrap site-footer__inner">
+      <div class="site-footer__brand">
+        <h2 class="wordmark wordmark--footer" id="footer-titre">
+          <span class="wordmark__mark" aria-hidden="true">LF</span>
+          <span class="wordmark__text">
+            <span class="wordmark__name">Le Fournil</span>
+            <span class="wordmark__sub">des Terreaux &middot; Lyon</span>
+          </span>
+        </h2>
+        <p class="site-footer__baseline">Boulangerie artisanale &middot; Pains au levain &amp; viennoiseries pur beurre</p>
+      </div>
+
+      <div class="site-footer__col">
+        <h3 class="site-footer__heading">Boutique</h3>
+        <p>12, rue Sainte-Catherine<br>69001 Lyon</p>
+        <p>Mardi – dimanche &middot; Fermé le lundi</p>
+      </div>
+
+      <div class="site-footer__col">
+        <h3 class="site-footer__heading">Contact</h3>
+        <p><a href="tel:+33478000000">04&nbsp;78&nbsp;00&nbsp;00&nbsp;00</a></p>
+        <p><a href="mailto:bonjour@lefournildesterreaux.fr">bonjour@lefournildesterreaux.fr</a></p>
+      </div>
+
+      <p class="site-footer__legal">
+        &copy; <span id="annee">2026</span> Le Fournil des Terreaux &middot; SIRET 000&nbsp;000&nbsp;000&nbsp;00000 &middot;
+        Textes, prix et photographies de démonstration&nbsp;— à remplacer avant mise en ligne.
+        <a class="site-footer__top" href="#haut">Haut de page</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

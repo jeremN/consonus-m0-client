@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Le Fournil des Terreaux">
+  <rect width="64" height="64" rx="14" fill="#54331A"/>
+  <g transform="rotate(-28 32 32)">
+    <rect x="10" y="26" width="44" height="16" rx="8" fill="#E8B96A"/>
+    <path d="M20 30 L24 38 M30 30 L34 38 M40 30 L44 38" stroke="#8A4B12" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <circle cx="32" cy="12" r="3" fill="#E8C87A"/>
+</svg>
