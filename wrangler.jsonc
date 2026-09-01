@@ -1,7 +1,0 @@
-{
-  "name": "consonus-m0-toy",
-  "main": ".svelte-kit/cloudflare/_worker.js",
-  "compatibility_date": "2026-08-01",
-  "compatibility_flags": ["nodejs_als"],
-  "assets": { "directory": ".svelte-kit/cloudflare", "binding": "ASSETS" }
-}

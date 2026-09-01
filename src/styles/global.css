@@ -1,0 +1,105 @@
+@import 'tailwindcss';
+
+/*
+ * Atelier Lumière — locked visual direction: "warm & minimal".
+ * See DESIGN.md for the rationale behind the palette, type scale and spacing.
+ */
+@theme {
+	/* --- Palette: warm neutrals + a single terracotta accent ------------- */
+	--color-cream: #fbf6ef; /* page background            */
+	--color-wax: #f4ead9; /* alternating section band   */
+	--color-sand: #e3d5c0; /* hairlines, borders         */
+	--color-clay: #7a5c44; /* muted body text (AA on cream + wax) */
+	--color-ember: #a4441f; /* accent, links, prices      */
+	--color-ember-deep: #7d3316; /* accent hover               */
+	--color-ink: #2a1f18; /* headings and body text     */
+
+	/* --- Typography: system stacks only (no webfont request) ------------ */
+	--font-display: ui-serif, 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, serif;
+	--font-sans:
+		ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+
+	/* --- Rhythm ---------------------------------------------------------- */
+	--spacing-section: 5rem;
+	--spacing-section-lg: 7.5rem;
+}
+
+@layer base {
+	:root {
+		color-scheme: light;
+	}
+
+	html {
+		scroll-behavior: smooth;
+		-webkit-text-size-adjust: 100%;
+	}
+
+	body {
+		background-color: var(--color-cream);
+		color: var(--color-ink);
+		font-family: var(--font-sans);
+		font-size: 1rem;
+		line-height: 1.7;
+		/* Belt-and-braces guard against horizontal overflow at 360px. */
+		overflow-x: hidden;
+	}
+
+	h1,
+	h2,
+	h3 {
+		font-family: var(--font-display);
+		font-weight: 400;
+		line-height: 1.15;
+		letter-spacing: -0.01em;
+		text-wrap: balance;
+	}
+
+	p {
+		text-wrap: pretty;
+	}
+
+	img {
+		max-width: 100%;
+		height: auto;
+	}
+
+	:focus-visible {
+		outline: 2px solid var(--color-ember);
+		outline-offset: 3px;
+		border-radius: 2px;
+	}
+
+	@media (prefers-reduced-motion: reduce) {
+		html {
+			scroll-behavior: auto;
+		}
+
+		*,
+		*::before,
+		*::after {
+			animation-duration: 0.01ms !important;
+			animation-iteration-count: 1 !important;
+			transition-duration: 0.01ms !important;
+		}
+	}
+}
+
+@utility shell {
+	width: 100%;
+	margin-inline: auto;
+	max-width: 72rem;
+	padding-inline: 1.25rem;
+
+	@media (width >= 48rem) {
+		padding-inline: 2rem;
+	}
+}
+
+@utility eyebrow {
+	display: block;
+	font-size: 0.75rem;
+	font-weight: 600;
+	letter-spacing: 0.18em;
+	text-transform: uppercase;
+	color: var(--color-ember);
+}

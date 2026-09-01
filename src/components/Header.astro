@@ -1,0 +1,23 @@
+---
+import LanguageSwitcher from './LanguageSwitcher.astro';
+import { localePath, sectionIds, type Locale } from '../data/content';
+import { site } from '../data/site';
+
+interface Props {
+	locale: Locale;
+}
+
+const { locale } = Astro.props;
+---
+
+<header class="border-b border-sand/70 bg-cream">
+	<div class="shell flex items-center justify-between gap-4 py-4 sm:py-5">
+		<a
+			href={`${localePath[locale]}#${sectionIds.hero}`}
+			class="font-display text-lg tracking-tight text-ink no-underline sm:text-xl"
+		>
+			{site.name}
+		</a>
+		<LanguageSwitcher locale={locale} />
+	</div>
+</header>

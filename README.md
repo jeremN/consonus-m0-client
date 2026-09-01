@@ -1,42 +1,40 @@
-# sv
+# Atelier Lumière — site vitrine statique
 
-Everything you need to build a Svelte project, powered by [`sv`](https://github.com/sveltejs/cli).
+Page unique de présentation d'un atelier de bougies artisanales à Lyon,
+disponible en français (`/`) et en anglais (`/en/`).
 
-## Creating a project
+- **Stack** : Astro (build Vite) + Tailwind CSS v4, HTML5 / CSS3.
+- **Sortie** : fichiers statiques uniquement, aucun runtime serveur.
+- **JavaScript** : aucun script applicatif n'est produit ; la page est
+  entièrement lisible sans JS.
 
-If you're seeing this, you've probably already done this step. Congrats!
+## Commandes
 
-```sh
-# create a new project
-npx sv create my-app
+| Commande        | Effet                                                 |
+| --------------- | ----------------------------------------------------- |
+| `npm install`   | installe les dépendances                              |
+| `npm run dev`   | serveur de développement sur `http://localhost:4321`  |
+| `npm run build` | génère le site statique dans `dist/`                  |
+| `npm run preview` | prévisualise le contenu de `dist/`                  |
+| `npm run check` | vérification de types Astro / TypeScript              |
+| `npm run images` | régénère les visuels de remplacement                 |
+
+## Arborescence
+
+```
+src/
+  assets/images/     visuels sources (optimisés au build par astro:assets)
+  components/        Hero, Artisan, Formats, Contact, Header, Footer, LanguageSwitcher
+  data/site.ts       marque, e-mail, adresse postale
+  data/content.ts    contenu éditorial FR + EN (emplacements de texte)
+  layouts/           gabarit HTML, métadonnées SEO / Open Graph / hreflang
+  pages/index.astro     version française  (/)
+  pages/en/index.astro  version anglaise   (/en/)
+  styles/global.css  jetons de design et styles de base
+public/              favicon, icône iOS, images Open Graph, robots.txt
+scripts/             génération des visuels de remplacement
 ```
 
-To recreate this project with the same configuration:
-
-```sh
-# recreate this project
-npx sv@0.17.0 create --template minimal --types ts --install npm consonus-m0-toy
-```
-
-## Developing
-
-Once you've created a project and installed dependencies with `npm install` (or `pnpm install` or `yarn`), start a development server:
-
-```sh
-npm run dev
-
-# or start the server and open the app in a new browser tab
-npm run dev -- --open
-```
-
-## Building
-
-To create a production version of your app:
-
-```sh
-npm run build
-```
-
-You can preview the production build with `npm run preview`.
-
-> To deploy your app, you may need to install an [adapter](https://svelte.dev/docs/kit/adapters) for your target environment.
+Voir `DESIGN.md` pour la direction visuelle et `HANDOVER.md` pour la
+livraison, le remplacement des textes et des photos, et les résultats des
+contrôles d'accessibilité et de performance.

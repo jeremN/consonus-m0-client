@@ -1,0 +1,21 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Hero from './Hero.astro';
+import Artisan from './Artisan.astro';
+import Formats from './Formats.astro';
+import Contact from './Contact.astro';
+import type { Locale } from '../data/content';
+
+interface Props {
+	locale: Locale;
+}
+
+const { locale } = Astro.props;
+---
+
+<BaseLayout locale={locale}>
+	<Hero locale={locale} />
+	<Artisan locale={locale} />
+	<Formats locale={locale} />
+	<Contact locale={locale} />
+</BaseLayout>
